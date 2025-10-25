@@ -1,0 +1,30 @@
+// backend/tsconfig.json
+{
+  "compilerOptions": {
+    "outDir": "./dist",
+    /* --- 基本的な設定 --- */
+    "target": "ES2020", // 生成するJavaScriptのバージョンを指定
+    "module": "NodeNext", // Node.jsの最新のモジュールシステム（import/export）を使う
+    "lib": ["ES2020"], // 利用可能なJavaScriptの機能セット
+    
+    /* --- モジュール解決 --- */
+    "moduleResolution": "NodeNext", // モジュールをどのように探すかを指定
+    
+    /* --- JSとの相互運用 --- */
+    "esModuleInterop": true, // CommonJS形式のモジュールをimportできるようにする（Expressなどで必要）
+    "allowSyntheticDefaultImports": true,
+
+    /* --- 型チェックの厳格さ --- */
+    "strict": true, // 全ての厳格な型チェックを有効にする
+    "forceConsistentCasingInFileNames": true, // ファイル名の大文字・小文字を区別する
+
+    /* --- 出力設定 --- */
+    // "outDir": "./dist", // TypeScriptをJavaScriptにコンパイルした際の出力先（本番ビルドで使う）
+    // "sourceMap": true, // デバッグ用のソースマップを生成する
+
+    /* --- パフォーマンス --- */
+    "skipLibCheck": true // 依存ライブラリの型チェックをスキップして高速化する
+  },
+  "include": ["**/*.ts"], // "server.ts"だけでなく、全ての.tsファイルを対象にする
+  "exclude": ["node_modules"] // 対象外とするディレクトリを指定
+}

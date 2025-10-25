@@ -10,9 +10,15 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "axios": "^1.12.2",
+    "buffer": "^6.0.3",
+    "keccak256": "^1.0.6",
+    "merkletreejs": "^0.6.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
+    "snarkjs": "^0.7.5",
     "viem": "^2.38.3",
+    "vite-plugin-node-polyfills": "^0.24.0",
     "wagmi": "^2.18.1"
   },
   "devDependencies": {
